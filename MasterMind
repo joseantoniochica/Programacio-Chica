@@ -17,9 +17,8 @@ resposta = ['','','','']
 intent = 0   # Número d'intents
 
 print('Anem a jugar al \033[1;32mMasterMind\033[0m:','\t\t\t\t',f'\033[8m{llista}\033[0m')
-print('\t','\u25cf \033[1m10 intents\033[0m')
-print('\t','\u25cf Introdueix números del 0 al 9 i pulsar ENTER')
-print('\t','\u25cf Troba la combinació correcte')
+print('\t','\u25cf Introdueix un número del 0 al 9 i pulsar ENTER fins a completar la seqüència')
+print('\t','\u25cf Troba la combinació correcte en menys de \033[1m10 intents\033[0m')
 print('')
 
 # JOC
@@ -38,7 +37,8 @@ while(not trobat and intent != -1):
             print(f"\033[F\033[{13+i*2}C", end="")
             resposta[i] = input(' ')
             
-            if(len(resposta[i]) == 1):
+            # Comprova si és un número entre 0 i 9
+            if(len(resposta[i]) == 1 and resposta[i].isdigit()):
                 break
 
     # Comprovació de respostes
