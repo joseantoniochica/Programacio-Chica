@@ -12,3 +12,8 @@ Modalitat - Artístic.
 
 ### Presentació:
 🚀 Aquí escric el que m'agrada, perquè farem moltes coses U.U 👍
+
+
+### Programes fets:
+1. MasterMind -> https://josechica.pyscriptapps.com/small-king/latest/
+
