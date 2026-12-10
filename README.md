@@ -15,5 +15,5 @@ Modalitat - Artístic.
 
 
 ### Programes fets:
-1. MasterMind -> https://josechica.pyscriptapps.com/small-king/latest/
+1. [MasterMind](https://josechica.pyscriptapps.com/small-king/latest/)
 
